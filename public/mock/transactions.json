@@ -1,0 +1,42 @@
+[
+ {
+  "id": 1,
+  "title": "Salary",
+  "type": "in",
+  "amount": 450,
+  "date": "2026-12-25",
+  "category": "Salary"
+ },
+ {
+  "id": 2,
+  "title": "Electricity bill",
+  "type": "out",
+  "amount": 28.5,
+  "date": "2026-12-26",
+  "category": "Bills"
+ },
+ {
+  "id": 3,
+  "title": "Coffee shop",
+  "type": "out",
+  "amount": 3.25,
+  "date": "2026-12-27",
+  "category": "Food"
+ },
+ {
+  "id": 4,
+  "title": "From Dara",
+  "type": "in",
+  "amount": 40,
+  "date": "2026-12-28",
+  "category": "Transfer"
+ },
+ {
+  "id": 5,
+  "title": "Phone top-up",
+  "type": "out",
+  "amount": 5,
+  "date": "2026-12-28",
+  "category": "Phone"
+ }
+]
